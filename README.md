@@ -9,5 +9,7 @@ Pesquisas, specs e materiais de apoio da UC Banco de Dados (75 h, 10 aulas).
 - [aula-02/](aula-02/) — pesquisa da Aula 02 (MER, DER, atributos, cardinalidade, notações, exemplo biblioteca, ferramentas, quiz e exercícios)
 - [specs/aula-03-spec.md](specs/aula-03-spec.md) — roteiro da Aula 03
 - [aula-03/](aula-03/) — pesquisa da Aula 03 (mapeamento DER→tabelas, chaves, anomalias, 1FN/2FN/3FN, dicionário de dados no Firebird, quiz e exercícios)
+- [specs/aula-04-spec.md](specs/aula-04-spec.md) — roteiro da Aula 04
+- [aula-04/](aula-04/) — pesquisa da Aula 04 (DDL no Firebird 5, constraints, IDENTITY/SEQUENCE/DOMAIN, ALTER/DROP, índices, isql, erros) + [script da biblioteca](aula-04/08-script-biblioteca.sql)
 
 Slides: https://lais666.github.io/slides-banco-dados/
