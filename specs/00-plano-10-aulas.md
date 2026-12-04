@@ -41,5 +41,5 @@
 ## Status
 | Aula | Spec | Pesquisa | Slide | Publicado |
 |---|---|---|---|---|
-| 01 | ✅ | ✅ | ✅ | aguardando aprovação |
+| 01 | ✅ | ✅ | ✅ | ✅ https://lais666.github.io/slides-banco-dados/aula-01/ |
 | 02–10 | plano acima | — | — | — |
