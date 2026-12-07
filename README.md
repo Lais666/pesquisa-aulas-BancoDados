@@ -19,5 +19,7 @@ Pesquisas, specs e materiais de apoio da UC Banco de Dados (75 h, 10 aulas).
 - [aula-07/](aula-07/) — pesquisa da Aula 07 (junção no WHERE e CROSS, INNER, OUTER, USING/NATURAL/alias/self join, várias tabelas e agregação, erros, 20 exercícios com gabarito)
 - [specs/aula-08-spec.md](specs/aula-08-spec.md) — roteiro da Aula 08
 - [aula-08/](aula-08/) — pesquisa da Aula 08 (subconsultas e CTE, views e WITH CHECK OPTION, transações/TCL e isolamento, erros, 20 exercícios com gabarito)
+- [specs/aula-09-spec.md](specs/aula-09-spec.md) — roteiro da Aula 09
+- [aula-09/](aula-09/) — pesquisa da Aula 09 (PSQL básico, procedures, functions, triggers, eventos, erros, 20 exercícios com gabarito)
 
 Slides: https://lais666.github.io/slides-banco-dados/

@@ -49,4 +49,5 @@
 | 06 | ✅ | ✅ | ✅ | ✅ https://lais666.github.io/slides-banco-dados/aula-06/ |
 | 07 | ✅ | ✅ | ✅ | ✅ https://lais666.github.io/slides-banco-dados/aula-07/ |
 | 08 | ✅ | ✅ | ✅ | ✅ https://lais666.github.io/slides-banco-dados/aula-08/ |
-| 09–10 | plano acima | — | — | — |
+| 09 | ✅ | ✅ | ✅ | ✅ https://lais666.github.io/slides-banco-dados/aula-09/ |
+| 10 | plano acima | — | — | — |
