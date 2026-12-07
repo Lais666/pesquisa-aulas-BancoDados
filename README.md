@@ -15,5 +15,7 @@ Pesquisas, specs e materiais de apoio da UC Banco de Dados (75 h, 10 aulas).
 - [aula-05/](aula-05/) — pesquisa da Aula 05 (INSERT/UPDATE/DELETE, SELECT e paginação, operadores, NULL, erros) + [dados de exemplo](aula-05/07-dados-exemplo-biblioteca.sql) + 20 consultas com gabarito
 - [specs/aula-06-spec.md](specs/aula-06-spec.md) — roteiro da Aula 06
 - [aula-06/](aula-06/) — pesquisa da Aula 06 (funções de data, número, texto e NULL; agregação; GROUP BY/HAVING; UNION; erros; 20 exercícios com gabarito)
+- [specs/aula-07-spec.md](specs/aula-07-spec.md) — roteiro da Aula 07
+- [aula-07/](aula-07/) — pesquisa da Aula 07 (junção no WHERE e CROSS, INNER, OUTER, USING/NATURAL/alias/self join, várias tabelas e agregação, erros, 20 exercícios com gabarito)
 
 Slides: https://lais666.github.io/slides-banco-dados/
