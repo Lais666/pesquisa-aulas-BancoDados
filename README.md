@@ -11,6 +11,8 @@ Pesquisas, specs e materiais de apoio da UC Banco de Dados (75 h, 10 aulas).
 - [aula-03/](aula-03/) — pesquisa da Aula 03 (mapeamento DER→tabelas, chaves, anomalias, 1FN/2FN/3FN, dicionário de dados no Firebird, quiz e exercícios)
 - [specs/aula-04-spec.md](specs/aula-04-spec.md) — roteiro da Aula 04
 - [aula-04/](aula-04/) — pesquisa da Aula 04 (DDL no Firebird 5, constraints, IDENTITY/SEQUENCE/DOMAIN, ALTER/DROP, índices, isql, erros) + [script da biblioteca](aula-04/08-script-biblioteca.sql)
+- [specs/aula-05-spec.md](specs/aula-05-spec.md) — roteiro da Aula 05
+- [aula-05/](aula-05/) — pesquisa da Aula 05 (INSERT/UPDATE/DELETE, SELECT e paginação, operadores, NULL, erros) + [dados de exemplo](aula-05/07-dados-exemplo-biblioteca.sql) + 20 consultas com gabarito
 - [specs/aula-06-spec.md](specs/aula-06-spec.md) — roteiro da Aula 06
 - [aula-06/](aula-06/) — pesquisa da Aula 06 (funções de data, número, texto e NULL; agregação; GROUP BY/HAVING; UNION; erros; 20 exercícios com gabarito)
 
