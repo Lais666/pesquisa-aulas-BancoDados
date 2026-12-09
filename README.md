@@ -21,5 +21,7 @@ Pesquisas, specs e materiais de apoio da UC Banco de Dados (75 h, 10 aulas).
 - [aula-08/](aula-08/) — pesquisa da Aula 08 (subconsultas e CTE, views e WITH CHECK OPTION, transações/TCL e isolamento, erros, 20 exercícios com gabarito)
 - [specs/aula-09-spec.md](specs/aula-09-spec.md) — roteiro da Aula 09
 - [aula-09/](aula-09/) — pesquisa da Aula 09 (PSQL básico, procedures, functions, triggers, eventos, erros, 20 exercícios com gabarito)
+- [specs/aula-10-spec.md](specs/aula-10-spec.md) — roteiro da Aula 10
+- [aula-10/](aula-10/) — pesquisa da Aula 10 (usuários e DCL, roles, gbak/nbackup, importação e exportação, projeto final, erros, 20 exercícios com gabarito)
 
 Slides: https://lais666.github.io/slides-banco-dados/
